@@ -1,0 +1,9 @@
+Administrador
+ARchivobd
+Cita
+Citas_consultorio
+Consultorio
+Doctor
+Main
+Paciente
+UsuarioAutentificacion
